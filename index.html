@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taste by Nick</title>
+<meta name="description" content="The things Nick loves, kept in one place.">
+<style>
+  :root {
+    --ink: #251f21;
+    --ink-2: #585254;
+    --hairline: #eae9ea;
+    --sand: #f4efec;
+    --teal: #73a89a;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--sand);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    background: #fff;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 24px 64px;
+    min-height: 100vh;
+  }
+  @media (min-width: 760px) {
+    body { padding: 48px 0; }
+    .page { border-radius: 24px; padding: 56px 48px 72px; box-shadow: 0 2px 16px rgba(37,31,33,.06); }
+  }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: 34px;
+    letter-spacing: -0.02em;
+    margin: 0 0 8px;
+  }
+  .count { color: var(--teal); font-weight: 600; font-size: 13px; margin: 0 0 16px; }
+  .intro { color: var(--ink); margin: 0 0 40px; max-width: 46ch; }
+  h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: 22px;
+    letter-spacing: -0.02em;
+    margin: 0 0 20px;
+  }
+  .card {
+    border: 1px solid var(--hairline);
+    border-radius: 20px;
+    padding: 24px;
+  }
+  .eyebrow { color: var(--ink-2); font-size: 12.5px; margin: 0 0 6px; }
+  .eyebrow .num { margin-right: 10px; }
+  .card h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: 26px;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+  }
+  .strip {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    margin: 0 -24px 6px;
+    padding: 0 24px 8px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .strip img {
+    height: 300px;
+    width: auto;
+    border-radius: 12px;
+    scroll-snap-align: start;
+    flex: 0 0 auto;
+    background: var(--sand);
+  }
+  .credit { color: var(--ink-2); font-size: 12px; margin: 0 0 20px; }
+  dl { margin: 0 0 20px; }
+  .fact {
+    display: flex;
+    gap: 16px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--hairline);
+  }
+  .fact:first-of-type { border-top: 1px solid var(--hairline); }
+  .fact dt { flex: 0 0 34%; color: var(--ink-2); }
+  .fact dd { margin: 0; font-weight: 600; }
+  .note { margin: 0 0 20px; }
+  .callout {
+    background: var(--sand);
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin: 0 0 20px;
+  }
+  .callout strong { display: block; margin-bottom: 4px; }
+  .srclink { color: var(--ink); font-weight: 600; }
+  footer {
+    color: var(--ink-2);
+    font-size: 12.5px;
+    margin-top: 48px;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>Taste by Nick</h1>
+  <p class="count">1 item</p>
+  <p class="intro">The things I love, kept in one place. First up: the IRO Kiven leather shirt from a store visit.</p>
+
+  <h2>The collection</h2>
+
+  <article class="card">
+    <p class="eyebrow"><span class="num">1</span>Clothing &middot; added 27 Nov 2026</p>
+    <h3>IRO Kiven oversized leather shirt</h3>
+
+    <div class="strip">
+      <img src="photos/kiven-front.jpg" alt="Model wearing the dark brown IRO Kiven leather shirt, full length">
+      <img src="photos/kiven-c.jpg" alt="Close view of the Kiven shirt collar, buttons and chest pocket">
+      <img src="photos/kiven-d.jpg" alt="Three-quarter view of the Kiven leather shirt">
+      <img src="photos/kiven-e.jpg" alt="Back view of the Kiven leather shirt">
+    </div>
+    <p class="credit">Photos: IRO</p>
+
+    <dl>
+      <div class="fact"><dt>Price</dt><dd>$837 on sale, was $1,395</dd></div>
+      <div class="fact"><dt>Colour</dt><dd>Dark brown</dd></div>
+      <div class="fact"><dt>Material</dt><dd>100% lambskin, polyester lining</dd></div>
+      <div class="fact"><dt>Fit</dt><dd>Oversized, classic shirt collar, button front, chest patch pocket</dd></div>
+      <div class="fact"><dt>Style code</dt><dd>MP100KIVEN-BRO02</dd></div>
+      <div class="fact"><dt>Size tried</dt><dd>S</dd></div>
+    </dl>
+
+    <p class="note">IRO calls it a leather shirt; it wears like a light jacket.</p>
+
+    <div class="callout">
+      <strong>Availability</strong>
+      On IRO&rsquo;s US online store, reduced from $1,395 to $837 for Black Friday. Size S in stock; every size from XS to XXXL selectable. Checked 27 Nov 2026.
+    </div>
+
+    <a class="srclink" href="https://www.iroparis.com/us/p/oversized-leather-shirt-MP100KIVEN26W_BRO02.html">iroparis.com</a>
+  </article>
+
+  <footer>Nothing is for sale on this page. It is a personal collection.</footer>
+</div>
+</body>
+</html>
